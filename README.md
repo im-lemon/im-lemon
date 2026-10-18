@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=doing+random+stuff.;i+love+esolangs)](https://git.io/typing-svg)
+![Python](https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg "Python")
 
 # What i like to make:
 - CLI Tools (I suck at GUI´s)
@@ -17,4 +17,4 @@
 - Python > Main language.
 - HTML, CSS > Hobby projects.
 - C > Only familiar with base concepts and SDL2
-- Ruby > Learning...
+- 
