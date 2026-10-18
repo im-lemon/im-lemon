@@ -17,4 +17,4 @@
 - Python > Main language.
 - HTML, CSS > Hobby projects.
 - C > Only familiar with base concepts and SDL2
-- 
+- C# > I know alot of this lannguage already due to its similairity to python on some level, love it.
