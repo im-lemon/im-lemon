@@ -1,5 +1,5 @@
-### Hi there!
-Hi, my name's im-lemon (lemon, or riyu) and I am a belgian hobbyist programmer, <br>who mainly uses python. The tools
+# Hi there!
+Hi, my name's im-lemon (also lemon, boolyan, or riyu) and I am a belgian hobbyist programmer, <br>who mainly uses python. The tools
 I like using are listed under here.<br><br>
 ![My Skills](https://skillicons.dev/icons?i=python,cs,vscode,git,bash,powershell,linux,github,markdown)
 <br><br>
