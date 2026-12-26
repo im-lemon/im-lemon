@@ -6,8 +6,8 @@ I like using are listed under here.<br><br>
 I like using python for application, due to its simplicity.<br> I also know C#, but i don't use it a lot (mainly because i'm not a game-dev lol)
 
 I love Machine Learning and Language Models; I am currently working on a tool for markov-chain text-generation<br>
-I also like Open Source Software (OSS), especially if it's free (FOSS). I like writing too; I am planning to release a custom<br>
-license for FOSS projects: "CopyFREE".<br><br><br>
+I also like Open Source Software (OSS), especially if it's free (FOSS). I like writing too; I just released a custom<br>
+license for FOSS projects: "CopyFREE"!<br><br><br>
 Some projects of mine that you might like:
 
 | Name  |Purpose / Description| Link  |
